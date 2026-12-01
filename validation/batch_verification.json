@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "jobs": 2,
+  "recursive": true,
+  "exit_code": 2,
+  "summary": {
+    "total": 3,
+    "ok": 0,
+    "partial": 2,
+    "errors": 1
+  },
+  "checks": {
+    "two_valid_base_only_files_processed": true,
+    "bad_workbook_isolated": true,
+    "relative_output_paths_preserved": true
+  },
+  "note": "Two Base-only copies and one intentionally corrupt synthetic file; no original row records included."
+}

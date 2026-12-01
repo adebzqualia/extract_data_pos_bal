@@ -1,0 +1,22 @@
+{
+  "defaults": {
+    "reporting_date": "2026-09-30",
+    "stock_year": 2026,
+    "country": "Belgium",
+    "currency": "EUR",
+    "amount_unit": "units"
+  },
+  "files": {
+    "belgium.xlsx": {
+      "manual_inputs": {
+        "KPI_2!C20": null,
+        "KPI_2!D20": null,
+        "KPI_2!E20": null,
+        "KPI_2!G34": null
+      }
+    },
+    "archives/belgium_august.xlsx": {
+      "reporting_date": "2026-08-31"
+    }
+  }
+}

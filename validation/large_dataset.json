@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "Synthetic Base-only XLSX ingestion and full runtime calculation; no Excel application.",
+  "synthetic_rows": 100000,
+  "expected_amount": 10000000,
+  "actual_amount": 10000000,
+  "actual_count": 100000,
+  "xlsx_bytes": 790826,
+  "runtime_seconds": 1.799,
+  "process_peak_rss_mib": 44.82,
+  "python": "3.12.14",
+  "platform": "Linux",
+  "caveat": "One synthetic date and blank status; timing and shared-string memory vary with real files. Peak RSS includes imports/fixture creation."
+}

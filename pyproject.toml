@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "belgium-kpi-from-base"
+version = "1.0.0"
+description = "Recreate audited Belgium Excel KPI reports from the Base worksheet alone"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1.5,<4"]
+
+[project.scripts]
+belgium-kpi = "belgium_kpi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["belgium_kpi*"]
+
+[tool.setuptools.package-data]
+belgium_kpi = ["rules.json"]

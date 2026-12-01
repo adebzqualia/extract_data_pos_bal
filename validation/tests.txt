@@ -1,0 +1,52 @@
+test_batch_isolated_errors_and_relative_paths (test_cli.CliTests.test_batch_isolated_errors_and_relative_paths) ... ok
+test_batch_name_collision_is_reported_not_overwritten (test_cli.CliTests.test_batch_name_collision_is_reported_not_overwritten) ... ok
+test_duplicate_json_keys_are_rejected (test_cli.CliTests.test_duplicate_json_keys_are_rejected) ... ok
+test_missing_metadata_and_input_overwrite_fail (test_cli.CliTests.test_missing_metadata_and_input_overwrite_fail) ... ok
+test_parameter_file_cannot_be_output (test_cli.CliTests.test_parameter_file_cannot_be_output) ... ok
+test_per_file_config_supplies_metadata_and_overrides_cli (test_cli.CliTests.test_per_file_config_supplies_metadata_and_overrides_cli) ... ok
+test_require_complete_saves_partial_before_exit_three (test_cli.CliTests.test_require_complete_saves_partial_before_exit_three) ... ok
+test_single_report_and_explicit_overwrite (test_cli.CliTests.test_single_report_and_explicit_overwrite) ... ok
+test_amount_bands_keep_the_negative_amount_sum_mismatch (test_engine.EngineRulesTests.test_amount_bands_keep_the_negative_amount_sum_mismatch) ... ok
+test_authority_old_vintage_december_cutoff_overlaps_prior_year (test_engine.EngineRulesTests.test_authority_old_vintage_december_cutoff_overlaps_prior_year) ... ok
+test_counts_are_records_not_unique_contracts (test_engine.EngineRulesTests.test_counts_are_records_not_unique_contracts) ... ok
+test_empty_and_zero_amount_denominators_are_undefined_not_zero (test_engine.EngineRulesTests.test_empty_and_zero_amount_denominators_are_undefined_not_zero) ... ok
+test_error_and_blank_dates_still_participate_in_amount_only_bands (test_engine.EngineRulesTests.test_error_and_blank_dates_still_participate_in_amount_only_bands) ... ok
+test_explicit_manual_zero_is_valid_and_never_treated_as_missing (test_engine.EngineRulesTests.test_explicit_manual_zero_is_valid_and_never_treated_as_missing) ... ok
+test_february_28_excludes_leap_day_and_late_february_28 (test_engine.EngineRulesTests.test_february_28_excludes_leap_day_and_late_february_28) ... ok
+test_history_years_stay_fixed_when_reporting_in_2027 (test_engine.EngineRulesTests.test_history_years_stay_fixed_when_reporting_in_2027) ... ok
+test_last_day_timestamp_count_and_amount_windows_differ (test_engine.EngineRulesTests.test_last_day_timestamp_count_and_amount_windows_differ) ... ok
+test_manual_value_is_not_silently_replaced_with_a_base_aggregate (test_engine.EngineRulesTests.test_manual_value_is_not_silently_replaced_with_a_base_aggregate) ... ok
+test_midmonth_count_cutoff_differs_from_full_month_amount (test_engine.EngineRulesTests.test_midmonth_count_cutoff_differs_from_full_month_amount) ... ok
+test_old_stock_floor_does_not_apply_to_processed_amounts (test_engine.EngineRulesTests.test_old_stock_floor_does_not_apply_to_processed_amounts) ... ok
+test_unavailable_history_and_manual_refund_propagate (test_engine.EngineRulesTests.test_unavailable_history_and_manual_refund_propagate) ... ok
+test_unknown_and_space_padded_statuses_count_as_processed_only (test_engine.EngineRulesTests.test_unknown_and_space_padded_statuses_count_as_processed_only) ... ok
+test_all_six_sections_and_row_labels_are_retained (test_layout.LayoutTests.test_all_six_sections_and_row_labels_are_retained) ... ok
+test_amount_first_band_preserves_count_sum_disagreement (test_layout.LayoutTests.test_amount_first_band_preserves_count_sum_disagreement) ... ok
+test_february_cutoff_does_not_expand_in_leap_year (test_layout.LayoutTests.test_february_cutoff_does_not_expand_in_leap_year) ... ok
+test_layout_does_not_mutate_evaluated_cells (test_layout.LayoutTests.test_layout_does_not_mutate_evaluated_cells) ... ok
+test_merged_or_blank_slots_do_not_become_zero_or_totals (test_layout.LayoutTests.test_merged_or_blank_slots_do_not_become_zero_or_totals) ... ok
+test_midmonth_amount_and_count_periods_stay_different (test_layout.LayoutTests.test_midmonth_amount_and_count_periods_stay_different) ... ok
+test_missing_inputs_keep_their_status_and_dependency (test_layout.LayoutTests.test_missing_inputs_keep_their_status_and_dependency) ... ok
+test_static_history_is_not_moved_by_stock_year (test_layout.LayoutTests.test_static_history_is_not_moved_by_stock_year) ... ok
+test_arithmetic_and_blank_reference (test_oracle.OracleTests.test_arithmetic_and_blank_reference) ... ok
+test_date_bounds_preserve_time (test_oracle.OracleTests.test_date_bounds_preserve_time) ... ok
+test_date_encodings_equivalent (test_oracle.OracleTests.test_date_encodings_equivalent) ... ok
+test_edate_clamps_and_drifts (test_oracle.OracleTests.test_edate_clamps_and_drifts) ... ok
+test_formula_injection_not_executed (test_oracle.OracleTests.test_formula_injection_not_executed) ... ok
+test_numeric_criteria_exclude_errors_and_text (test_oracle.OracleTests.test_numeric_criteria_exclude_errors_and_text) ... ok
+test_status_comparison_case_insensitive_not_trimmed (test_oracle.OracleTests.test_status_comparison_case_insensitive_not_trimmed) ... ok
+test_zero_denominator_is_excel_error (test_oracle.OracleTests.test_zero_denominator_is_excel_error) ... ok
+test_ambiguous_or_invalid_is_not_zero (test_reader.NumberTests.test_ambiguous_or_invalid_is_not_zero) ... ok
+test_dates_preserve_timestamp_and_excel_epoch (test_reader.NumberTests.test_dates_preserve_timestamp_and_excel_epoch) ... ok
+test_french_formats_and_accounting (test_reader.NumberTests.test_french_formats_and_accounting) ... ok
+test_duplicate_and_missing_headers_fail (test_reader.ReaderTests.test_duplicate_and_missing_headers_fail) ... ok
+test_error_date_and_blank_date_preserved_distinctly (test_reader.ReaderTests.test_error_date_and_blank_date_preserved_distinctly) ... ok
+test_explicit_mapping_and_1904_dates (test_reader.ReaderTests.test_explicit_mapping_and_1904_dates) ... ok
+test_formula_inputs_rejected_even_with_cache (test_reader.ReaderTests.test_formula_inputs_rejected_even_with_cache) ... ok
+test_lenient_row_skips_are_explicit_and_counted (test_reader.ReaderTests.test_lenient_row_skips_are_explicit_and_counted) ... ok
+test_shifted_header_reordered_columns_and_blank_gap (test_reader.ReaderTests.test_shifted_header_reordered_columns_and_blank_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.144s
+
+OK

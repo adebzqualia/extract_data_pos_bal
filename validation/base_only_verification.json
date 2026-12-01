@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "reference_file": "BELGIUM(1).xlsx",
+  "base_only_file": "Belgium_Base_only.xlsx",
+  "reference_sha256": "3aa042fca30015db3a1bd51d7aafd32bb0d8ea02c7ad2769af7a093d737ed25e",
+  "base_only_sha256": "b9d043dc2cba3b4e7097d028b4c6b8fed3e20efc9727bcf93b57f4c60354d204",
+  "base_worksheet_xml_sha256": "8d2b1fc64edad68b4b22172ec3b2530db54915dd04c31ab9738f3ba54fc8f574",
+  "sheet_names": [
+    "Base"
+  ],
+  "defined_names": [],
+  "parameters": {
+    "reporting_date": "2026-09-30T00:00:00",
+    "currency": "EUR",
+    "country": "Belgium",
+    "stock_year": 2026,
+    "amount_unit": "units"
+  },
+  "manual_inputs_supplied": {},
+  "assertions": {
+    "kpi_cells_sections_and_labels_identical": true,
+    "derived_date_helpers_identical": true,
+    "source_statistics_identical": true,
+    "issues_identical": true,
+    "completeness_identical": true,
+    "source_base_xml_identical": true,
+    "runtime_reports_no_other_sheets_read": true,
+    "only_base_sheet_present": true,
+    "no_defined_names": true,
+    "all_reference_kpi_cells_retained": true,
+    "only_expected_extra_manual_placeholders": true,
+    "no_unsupplied_manual_values_invented": true,
+    "all_available_formula_values_match_independent_oracle": true,
+    "all_available_literal_values_match_reference": true
+  },
+  "coverage": {
+    "reference_nonempty_kpi_cells": 301,
+    "source_kpi_formula_cells": 201,
+    "source_kpi_literal_cells": 100,
+    "runtime_kpi_cells": 304,
+    "added_manual_placeholders": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20"
+    ],
+    "sections_per_kpi": {
+      "KPI_1": 2,
+      "KPI_2": 2,
+      "KPI_3": 2
+    }
+  },
+  "runtime_reference_comparison": {
+    "kpi_formula_cells": {
+      "match": 190,
+      "expected_unavailable": 11
+    },
+    "kpi_literal_cells": {
+      "match": 99,
+      "expected_unavailable": 1
+    },
+    "explanation": "Unavailable results are restricted to the identified manual/historical inputs and their dependent formulas. All available original KPI cells match independently calculated reference values."
+  },
+  "source_statistics": {
+    "records": 22654,
+    "valid_positive_dates": 22557,
+    "blank_positive_dates": 0,
+    "error_positive_dates": 97,
+    "blank_amounts": 0,
+    "negative_amounts": 4,
+    "zero_amounts": 97,
+    "amount_sum": 10585262.42,
+    "non_midnight_dates": 0,
+    "unknown_status_records": 0,
+    "status_counts": {
+      "refund_c": 22322,
+      "": 332
+    },
+    "unknown_status_examples": [],
+    "first_positive_date": "2024-06-01T00:00:00",
+    "last_positive_date": "2026-09-01T00:00:00"
+  },
+  "reader_metadata": {
+    "file": "Belgium_Base_only.xlsx",
+    "sheets_read": [
+      "Base"
+    ],
+    "header_row": 4,
+    "columns": {
+      "contract_number": {
+        "index": 1,
+        "letter": "A",
+        "header": "Contract number"
+      },
+      "amount": {
+        "index": 2,
+        "letter": "B",
+        "header": "Amount"
+      },
+      "positive_date": {
+        "index": 3,
+        "letter": "C",
+        "header": "Date of positive balance"
+      },
+      "decision_date": {
+        "index": 4,
+        "letter": "D",
+        "header": "Date of decision"
+      },
+      "decision_status": {
+        "index": 5,
+        "letter": "E",
+        "header": "Decision Status"
+      }
+    },
+    "rows_seen": 131784,
+    "data_rows": 22654,
+    "blank_rows": 109130,
+    "invalid_rows": 0,
+    "header_rows_scanned": 4,
+    "positive_date_errors": 97,
+    "blank_positive_dates": 0,
+    "blank_amounts": 0,
+    "strict": true,
+    "excel_epoch": "1899-12-30",
+    "date_system": "1900"
+  },
+  "output_completeness": {
+    "status": "partial",
+    "missing_manual_inputs": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34"
+    ],
+    "unavailable_cells": [
+      "KPI_2!C21",
+      "KPI_2!D21",
+      "KPI_2!E21",
+      "KPI_2!B30",
+      "KPI_2!G30",
+      "KPI_2!B34",
+      "KPI_2!G34",
+      "KPI_2!G36",
+      "KPI_2!B38",
+      "KPI_2!G38",
+      "KPI_2!B40",
+      "KPI_2!G40",
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20"
+    ],
+    "scope": "Completeness of configured output cells; source population completeness cannot be established from a reduced Base."
+  },
+  "comparison_notes": [
+    "Both conversions use only Base data; the reference KPI and supporting sheet values are never read by calculate().",
+    "The independently evaluated reference-formula/cache comparison is in reference_validation.json.",
+    "Input filenames differ by construction and are excluded from the equality check.",
+    "Missing historical/manual inputs remain null in both conversions; no values were supplied for this check.",
+    "The temporary Base-only workbook contains original user records and is excluded from the distributable package."
+  ]
+}
